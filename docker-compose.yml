@@ -15,7 +15,7 @@ volumes:
   immichdb_data:
     name: immichdb_data
 services:
-  # ── REVERSE PROXY ───────────────────────────────────────────────────────────
+# ── REVERSE PROXY ───────────────────────────────────────────────────────────
   caddy:
     image: slothcroissant/caddy-cloudflaredns:latest
     container_name: caddy
