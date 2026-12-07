@@ -74,8 +74,10 @@ services:
       - /var/run/docker.sock:/var/run/docker.sock
       - /home/kanasu:/home/kanasu:ro
       - /srv/appdata:/srv/appdata:ro
-      - /mnt/asus/kserver_backup:/mnt/asus/kserver_backup:ro
-    env_file:
+      - /srv/dna-library:/srv/dna-library:ro
+      - /srv/dna-backup:/srv/dna-backup:ro
+      - /srv/frigate:/srv/frigate:ro
+  env_fil:
       - .env
     environment:
       HOMEPAGE_ALLOWED_HOSTS: home.core-dna.com,192.168.50.201:3000,localhost:3000
