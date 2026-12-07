@@ -224,6 +224,10 @@ services:
     environment:
       - FRIGATE_FRONT_PASSWORD=${FRIGATE_FRONT_PASSWORD}
       - FRIGATE_SIDE_PASSWORD=${FRIGATE_SIDE_PASSWORD}
+      - type: tmpfs
+        target: /tmp/cache
+        tmpfs:
+          size: 2000000000
       - TZ=Australia/Melbourne
     ports:
       - "5000:5000"
